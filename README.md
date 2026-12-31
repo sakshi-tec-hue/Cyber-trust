@@ -8,7 +8,7 @@ A demo banking web app that explores simple transaction security features, with 
 
 | Login | Sign up |
 | :---: | :---: |
-| ![Login page](<login(1).png>) | ![Sign-up page](signup.png) |
+|![Login page](<login (1).png>)| ![Sign-up page](signup.png) |
 | **Dashboard** | **Account** |
 | ![Dashboard](dashboard.png) | ![Account page](account.png) |
 
